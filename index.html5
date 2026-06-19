@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Form and Table</title>
+</head>
+<body>
+
+<h1>Customer Registration Form</h1>
+
+<h2>Customer Records</h2>
+<table border="1">
+<tr>
+<th>Crust_ID</th>
+<th>Name</th>
+<th>Orders</th>
+</tr>
+<tr>
+<td>001</td>
+<td>Alex</td>
+<td>Eggs</td>
+</tr>
+<tr>
+<td>002</td>
+<td>Jane</td>
+<td>Apples</td>
+</tr>
+<tr>
+<td>003</td>
+<td>Tom</td>
+<td>Juice</td>
+</tr>
+</table>
+
+<br>
+
+<h2>Registration Form</h2>
+
+<form>
+<label for="firstname">Firstname:</label><br>
+<input type="text" id="firstname" name="firstname"><br><br>
+
+<label for="lastname">Lastname:</label><br>
+<input type="text" id="lastname" name="lastname"><br><br>
+
+
+<label for="password">Password:</label><br>
+<input type="password" id="password" name="password"><br><br>
+
+<input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
+<input type="text" id="firstname" name="firstname"><br><br>
